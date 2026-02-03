@@ -126,6 +126,46 @@ document.addEventListener('DOMContentLoaded', () => {
             window.open(whatsappUrl, '_blank');
         });
     }
+
+    // TOC Generator (Auto-run if TOC container exists)
+    const tocList = document.querySelector('.toc-list');
+    const tocHeader = document.querySelector('.toc-header');
+
+    if (tocList && tocHeader) {
+        const articleContent = document.querySelector('.blog-content');
+        if (articleContent) {
+            const headings = articleContent.querySelectorAll('h2, h3');
+
+            headings.forEach((heading, index) => {
+                const id = `heading-${index}`;
+                heading.id = id;
+
+                const li = document.createElement('li');
+                if (heading.tagName === 'H3') li.classList.add('sub-item');
+
+                const a = document.createElement('a');
+                a.href = `#${id}`;
+                a.textContent = heading.textContent;
+
+                li.appendChild(a);
+                tocList.appendChild(li);
+            });
+        }
+
+        // Toggle Expand/Collapse
+        tocHeader.addEventListener('click', () => {
+            const icon = tocHeader.querySelector('i');
+            tocList.classList.toggle('collapsed');
+
+            if (tocList.classList.contains('collapsed')) {
+                icon.classList.remove('fa-chevron-up');
+                icon.classList.add('fa-chevron-down');
+            } else {
+                icon.classList.remove('fa-chevron-down');
+                icon.classList.add('fa-chevron-up');
+            }
+        });
+    }
 });
 
 // Function to handle product ordering via WhatsApp
