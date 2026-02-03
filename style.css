@@ -266,39 +266,51 @@ img {
 /* Hero Section */
 .hero {
     text-align: center;
-    padding: 60px 0 100px;
+    padding: 100px 0 60px;
+    /* Better vertical balance */
     position: relative;
 }
 
 .hero-content .subtitle {
-    font-size: 16px;
+    font-size: 18px;
+    /* Slightly larger for readability */
     margin-bottom: 0px;
     color: #555;
+    letter-spacing: 1px;
+    /* Add breathing room */
+    text-transform: uppercase;
+    /* Match the aesthetic */
 }
 
 .hero-content h1 {
     font-family: var(--font-heading);
-    font-size: 120px;
-    line-height: 1;
+    /* Fluid typography for better proportionality on all screens */
+    font-size: clamp(48px, 13vw, 130px);
+    line-height: 0.9;
     font-weight: 800;
-    letter-spacing: -5px;
-    margin: 10px 0 40px;
+    letter-spacing: -3px;
+    margin: 15px 0 clamp(30px, 5vw, 50px);
     text-transform: uppercase;
 }
 
 .hero-visual {
     position: relative;
-    max-width: 600px;
+    max-width: 800px;
+    /* Give it more room */
     margin: 0 auto;
-    height: 500px;
-    /* Adjust based on image aspect ratio */
+    height: auto;
+    /* Allow flexible height */
+    min-height: 400px;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
 .hero-img {
-    height: 100%;
+    height: auto;
+    max-height: 550px;
+    /* Limit height while maintaining proportion */
+    width: auto;
     object-fit: contain;
     z-index: 2;
     position: relative;
@@ -362,6 +374,17 @@ img {
 
 .hero-cta {
     margin-top: 80px;
+}
+
+/* Page Header Modifier */
+.hero.page-header {
+    padding: 100px 0 50px;
+    min-height: auto;
+}
+
+.hero.page-header .hero-content h1 {
+    font-size: clamp(40px, 10vw, 80px);
+    margin: 10px 0 20px;
 }
 
 /* Why Choose Us */
@@ -781,9 +804,7 @@ img {
         /* Ensure padding on smaller desktops */
     }
 
-    .hero-content h1 {
-        font-size: 80px;
-    }
+
 
     .floating-card.left {
         left: 0;
@@ -824,10 +845,7 @@ img {
         /* Increase touch target */
     }
 
-    .hero-content h1 {
-        font-size: 60px;
-        margin-bottom: 20px;
-    }
+
 
     .hero-tags {
         position: static;
@@ -902,9 +920,7 @@ img {
 }
 
 @media (max-width: 480px) {
-    .hero-content h1 {
-        font-size: 48px;
-    }
+
 
     .btn-primary {
         padding: 10px 24px;
