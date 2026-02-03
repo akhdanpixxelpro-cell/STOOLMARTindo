@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - StoolMart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Syne:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html" style="text-decoration:none;">STOOLMART</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <header class="hero" style="padding-bottom: 40px; min-height: auto;">
+        <div class="container">
+            <div class="hero-content">
+                <p class="subtitle animate-fade-up">We'd love to hear from you</p>
+                <h1 class="animate-fade-up delay-1">CONTACT US</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section" style="padding: 60px 0 100px;">
+        <div class="container">
+            <div class="contact-wrapper" style="display: flex; gap: 60px; flex-wrap: wrap;">
+                <!-- Contact Info -->
+                <div class="contact-info" style="flex: 1; min-width: 300px;">
+                    <h3 style="font-size: 24px; margin-bottom: 30px;">Get in Touch</h3>
+
+                    <div class="info-item" style="margin-bottom: 30px; display: flex; gap: 20px;">
+                        <div class="icon" style="font-size: 24px; color: var(--accent-color);"><i
+                                class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4 style="font-weight: 600; margin-bottom: 5px;">Visit Us</h4>
+                            <p style="color: #666;">123 Furniture St, Los Angeles, CA 90012</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item" style="margin-bottom: 30px; display: flex; gap: 20px;">
+                        <div class="icon" style="font-size: 24px; color: var(--accent-color);"><i
+                                class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4 style="font-weight: 600; margin-bottom: 5px;">Call Us</h4>
+                            <p style="color: #666;">+1 564-644-5965</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item" style="margin-bottom: 30px; display: flex; gap: 20px;">
+                        <div class="icon" style="font-size: 24px; color: var(--accent-color);"><i
+                                class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4 style="font-weight: 600; margin-bottom: 5px;">Email Us</h4>
+                            <p style="color: #666;">hello@stoolmart.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-box"
+                    style="flex: 1.5; min-width: 300px; background: #fff; padding: 40px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); border: 1px solid #f0f0f0;">
+                    <h3 style="font-size: 24px; margin-bottom: 30px;">Send a Message</h3>
+                    <form id="whatsapp-form">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                            <input type="text" id="wa-name" placeholder="Name" required
+                                style="padding: 15px; border: 1px solid #eee; border-radius: 5px; width: 100%;">
+                            <input type="email" id="wa-email" placeholder="Email" required
+                                style="padding: 15px; border: 1px solid #eee; border-radius: 5px; width: 100%;">
+                        </div>
+                        <input type="text" id="wa-subject" placeholder="Subject"
+                            style="margin-bottom: 20px; padding: 15px; border: 1px solid #eee; border-radius: 5px; width: 100%;">
+                        <textarea id="wa-message" placeholder="Your Message" rows="5" required
+                            style="margin-bottom: 20px; padding: 15px; border: 1px solid #eee; border-radius: 5px; width: 100%; font-family: inherit;"></textarea>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send via WhatsApp <i
+                                class="fab fa-whatsapp"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">STOOLMART</div>
+                <p>The contrast between those elements creates a happy and mood.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>ABOUT</h4>
+                    <ul>
+                        <li><a href="contact.html">Partnership</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>PRODUCT</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="about.html">Features</a></li>
+                        <li><a href="contact.html">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>RESOURCES</h4>
+                    <ul>
+                        <li><a href="about.html">Career</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Legal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>CONTACT</h4>
+                    <ul>
+                        <li><a href="mailto:hello@stoolmart.com">hello@stoolmart.com</a></li>
+                        <li><a href="https://wa.me/15646445965">+1 564-644-5965</a></li>
+                        <li><a href="https://goo.gl/maps/placeholder">Los Angeles, CA</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2021 Stoolmart All Rights Reserved.</p>
+            <a href="#" class="back-to-top">BACK TO TOP</a>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-controls">
+        <a href="https://wa.me/15646445965" class="float-btn wa-float" target="_blank"><i
+                class="fab fa-whatsapp"></i></a>
+        <button class="float-btn scroll-top-float"><i class="fas fa-arrow-up"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
